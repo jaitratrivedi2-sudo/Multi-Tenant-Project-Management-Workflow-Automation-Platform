@@ -1,0 +1,51 @@
+task_id,project_id,org_id,title,status,priority,assignee_id,created_at,updated_at,due_date,completed_at
+task-001,proj-web,org-acme,Setup Next.js multi-tenant routing,DONE,HIGH,user-alice,2026-10-01T09:00:00Z,2026-10-03T15:00:00Z,2026-10-05T17:00:00Z,2026-10-03T15:00:00Z
+task-002,proj-web,org-acme,Build organization switcher dropdown,DONE,MEDIUM,user-bob,2026-10-02T10:00:00Z,2026-10-04T12:00:00Z,2026-10-06T17:00:00Z,2026-10-04T12:00:00Z
+task-003,proj-web,org-acme,Implement RBAC permission guard,DONE,URGENT,user-alice,2026-10-03T08:30:00Z,2026-10-06T18:00:00Z,2026-10-05T17:00:00Z,2026-10-06T18:00:00Z
+task-004,proj-web,org-acme,Design project board Kanban columns,DONE,HIGH,user-carol,2026-10-04T11:00:00Z,2026-10-07T16:00:00Z,2026-10-08T17:00:00Z,2026-10-07T16:00:00Z
+task-005,proj-web,org-acme,Add drag and drop task reordering,DONE,MEDIUM,user-carol,2026-10-05T09:15:00Z,2026-10-10T14:30:00Z,2026-10-12T17:00:00Z,2026-10-10T14:30:00Z
+task-006,proj-web,org-acme,Create task detail slide-over drawer,DONE,LOW,user-bob,2026-10-06T13:00:00Z,2026-10-08T11:00:00Z,2026-10-10T17:00:00Z,2026-10-08T11:00:00Z
+task-007,proj-web,org-acme,Implement dark mode theme tokens,CANCELLED,LOW,user-dave,2026-10-07T10:00:00Z,2026-10-09T09:00:00Z,2026-10-15T17:00:00Z,
+task-008,proj-web,org-acme,Add keyboard shortcuts modal,TODO,LOW,user-dave,2026-10-08T09:00:00Z,2026-10-08T09:00:00Z,2026-11-10T17:00:00Z,
+task-009,proj-web,org-acme,Optimize dashboard bundle splitting,IN_PROGRESS,HIGH,user-alice,2026-10-09T14:00:00Z,2026-11-18T10:00:00Z,2026-11-20T17:00:00Z,
+task-010,proj-web,org-acme,Fix sticky table header alignment,DONE,MEDIUM,user-bob,2026-10-10T09:00:00Z,2026-10-11T17:00:00Z,2026-10-12T17:00:00Z,2026-10-11T17:00:00Z
+task-011,proj-api,org-acme,Scaffold Express tenant middleware,DONE,URGENT,user-dave,2026-10-11T08:00:00Z,2026-10-13T16:00:00Z,2026-10-14T17:00:00Z,2026-10-13T16:00:00Z
+task-012,proj-api,org-acme,Add Prisma schema indexes for orgId,DONE,HIGH,user-dave,2026-10-12T09:30:00Z,2026-10-15T11:30:00Z,2026-10-15T17:00:00Z,2026-10-15T11:30:00Z
+task-013,proj-api,org-acme,Implement JWT refresh token rotation,DONE,URGENT,user-alice,2026-10-13T10:00:00Z,2026-10-18T19:00:00Z,2026-10-17T17:00:00Z,2026-10-18T19:00:00Z
+task-014,proj-api,org-acme,Configure Redis rate limiter per tenant,IN_PROGRESS,HIGH,user-dave,2026-10-14T11:00:00Z,2026-11-15T09:00:00Z,2026-11-18T17:00:00Z,
+task-015,proj-api,org-acme,Add BullMQ webhook delivery worker,IN_PROGRESS,MEDIUM,user-eve,2026-10-15T08:45:00Z,2026-11-22T14:00:00Z,2026-12-01T17:00:00Z,
+task-016,proj-api,org-acme,Build CSV export streaming endpoint,DONE,MEDIUM,user-eve,2026-10-16T09:00:00Z,2026-10-20T15:00:00Z,2026-10-21T17:00:00Z,2026-10-20T15:00:00Z
+task-017,proj-api,org-acme,Write OpenAPI schema validation tests,TODO,MEDIUM,user-bob,2026-10-17T10:00:00Z,2026-10-17T10:00:00Z,2026-11-15T17:00:00Z,
+task-018,proj-api,org-acme,Add audit log archival cron job,TODO,LOW,user-eve,2026-10-18T12:00:00Z,2026-10-18T12:00:00Z,2026-12-10T17:00:00Z,
+task-019,proj-api,org-acme,Support SAML SSO metadata import,CANCELLED,MEDIUM,user-alice,2026-10-19T09:00:00Z,2026-10-22T10:00:00Z,2026-10-30T17:00:00Z,
+task-020,proj-api,org-acme,Harden CORS and helmet headers,DONE,HIGH,user-dave,2026-10-20T09:00:00Z,2026-10-21T18:00:00Z,2026-10-23T17:00:00Z,2026-10-21T18:00:00Z
+task-021,proj-mobile,org-acme,Initialize React Native navigation stack,DONE,HIGH,user-carol,2026-10-21T08:00:00Z,2026-10-25T16:00:00Z,2026-10-26T17:00:00Z,2026-10-25T16:00:00Z
+task-022,proj-mobile,org-acme,Implement offline task cache queue,IN_PROGRESS,URGENT,user-carol,2026-10-22T09:00:00Z,2026-11-19T12:00:00Z,2026-11-21T17:00:00Z,
+task-023,proj-mobile,org-acme,Add push notification token registration,TODO,HIGH,user-eve,2026-10-23T10:00:00Z,2026-10-23T10:00:00Z,2026-12-05T17:00:00Z,
+task-024,proj-mobile,org-acme,Fix Android deep linking redirect,DONE,MEDIUM,user-carol,2026-10-24T11:00:00Z,2026-10-28T13:00:00Z,2026-10-27T17:00:00Z,2026-10-28T13:00:00Z
+task-025,proj-mobile,org-acme,Add biometric unlock prompt,TODO,LOW,user-bob,2026-10-25T14:00:00Z,2026-10-25T14:00:00Z,2026-12-15T17:00:00Z,
+task-026,proj-web,org-acme,Build analytics health widget card,DONE,HIGH,user-alice,2026-10-26T09:00:00Z,2026-10-30T17:00:00Z,2026-11-01T17:00:00Z,2026-10-30T17:00:00Z
+task-027,proj-web,org-acme,Integrate workload distribution bar chart,IN_PROGRESS,MEDIUM,user-bob,2026-10-27T09:30:00Z,2026-11-23T11:00:00Z,2026-11-30T17:00:00Z,
+task-028,proj-web,org-acme,Implement CSV report download button,DONE,MEDIUM,user-alice,2026-10-28T10:00:00Z,2026-10-29T16:00:00Z,2026-11-02T17:00:00Z,2026-10-29T16:00:00Z
+task-029,proj-web,org-acme,Add inline comment mentions autocomplete,TODO,MEDIUM,user-carol,2026-10-29T11:00:00Z,2026-10-29T11:00:00Z,2026-11-12T17:00:00Z,
+task-030,proj-web,org-acme,Support recurring task template cloning,TODO,LOW,user-dave,2026-10-30T15:00:00Z,2026-10-30T15:00:00Z,2026-12-20T17:00:00Z,
+task-031,proj-core,org-globex,Provision Globex tenant database schema,DONE,URGENT,user-eve,2026-11-01T08:00:00Z,2026-11-02T14:00:00Z,2026-11-03T17:00:00Z,2026-11-02T14:00:00Z
+task-032,proj-core,org-globex,Import legacy Jira project backlog,DONE,HIGH,user-eve,2026-11-02T09:00:00Z,2026-11-08T18:00:00Z,2026-11-06T17:00:00Z,2026-11-08T18:00:00Z
+task-033,proj-core,org-globex,Configure Globex SSO identity provider,IN_PROGRESS,HIGH,user-alice,2026-11-03T10:00:00Z,2026-11-20T09:00:00Z,2026-11-22T17:00:00Z,
+task-034,proj-core,org-globex,Map custom workflow states to Kanban,DONE,MEDIUM,user-bob,2026-11-04T09:00:00Z,2026-11-07T15:00:00Z,2026-11-09T17:00:00Z,2026-11-07T15:00:00Z
+task-035,proj-core,org-globex,Create SLA breach alert threshold rule,TODO,URGENT,user-dave,2026-11-05T10:00:00Z,2026-11-05T10:00:00Z,2026-11-19T17:00:00Z,
+task-036,proj-core,org-globex,Verify multi-region backup restore drill,DONE,HIGH,user-eve,2026-11-06T08:00:00Z,2026-11-09T12:00:00Z,2026-11-10T17:00:00Z,2026-11-09T12:00:00Z
+task-037,proj-core,org-globex,Setup Grafana latency dashboards,DONE,MEDIUM,user-dave,2026-11-07T11:00:00Z,2026-11-10T16:00:00Z,2026-11-11T17:00:00Z,2026-11-10T16:00:00Z
+task-038,proj-core,org-globex,Archive deprecated v1 webhook endpoints,CANCELLED,LOW,user-bob,2026-11-08T09:00:00Z,2026-11-11T10:00:00Z,2026-11-20T17:00:00Z,
+task-039,proj-core,org-globex,Add cycle time percentile API test,DONE,MEDIUM,user-alice,2026-11-09T09:00:00Z,2026-11-12T17:00:00Z,2026-11-13T17:00:00Z,2026-11-12T17:00:00Z
+task-040,proj-core,org-globex,Implement automated weekly digest email,IN_PROGRESS,MEDIUM,user-carol,2026-11-10T10:00:00Z,2026-11-24T15:00:00Z,2026-12-03T17:00:00Z,
+task-041,proj-billing,org-globex,Integrate Stripe subscription webhooks,DONE,URGENT,user-dave,2026-11-11T08:30:00Z,2026-11-14T16:30:00Z,2026-11-15T17:00:00Z,2026-11-14T16:30:00Z
+task-042,proj-billing,org-globex,Calculate seat-based usage overages,IN_PROGRESS,HIGH,user-eve,2026-11-12T09:00:00Z,2026-11-23T11:00:00Z,2026-11-29T17:00:00Z,
+task-043,proj-billing,org-globex,Generate monthly PDF invoice attachments,TODO,MEDIUM,user-bob,2026-11-13T10:00:00Z,2026-11-13T10:00:00Z,2026-12-08T17:00:00Z,
+task-044,proj-billing,org-globex,Handle failed payment dunning retries,TODO,HIGH,user-alice,2026-11-14T11:00:00Z,2026-11-14T11:00:00Z,2026-11-23T17:00:00Z,
+task-045,proj-billing,org-globex,Add billing portal audit trail events,DONE,LOW,user-carol,2026-11-15T09:00:00Z,2026-11-17T14:00:00Z,2026-11-18T17:00:00Z,2026-11-17T14:00:00Z
+task-046,proj-billing,org-globex,Support annual plan proration logic,DONE,HIGH,user-dave,2026-11-16T08:00:00Z,2026-11-21T19:00:00Z,2026-11-19T17:00:00Z,2026-11-21T19:00:00Z
+task-047,proj-billing,org-globex,Validate VAT tax ID format on checkout,TODO,MEDIUM,user-eve,2026-11-17T12:00:00Z,2026-11-17T12:00:00Z,2026-12-12T17:00:00Z,
+task-048,proj-billing,org-globex,Deprecate legacy coupon code table,CANCELLED,LOW,user-bob,2026-11-18T10:00:00Z,2026-11-19T09:00:00Z,2026-11-28T17:00:00Z,
+task-049,proj-billing,org-globex,Add invoice export to CSV endpoint,DONE,MEDIUM,user-alice,2026-11-19T09:00:00Z,2026-11-22T16:00:00Z,2026-11-24T17:00:00Z,2026-11-22T16:00:00Z
+task-050,proj-billing,org-globex,Test webhook signature replay protection,IN_PROGRESS,URGENT,user-dave,2026-11-20T09:00:00Z,2026-11-24T18:00:00Z,2026-12-01T17:00:00Z,
